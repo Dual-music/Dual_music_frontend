@@ -88,8 +88,8 @@ const HelpCenter = () => {
                   <p className="text-sm text-muted-foreground mb-2">
                     {t("emailSupportDesc")}
                   </p>
-                  <a href="mailto:support@dualmusic.com" className="text-primary hover:underline">
-                    support@dualmusic.com
+                  <a href="mailto:contact@dualmusic.pro" className="text-primary hover:underline">
+                    contact@dualmusic.pro
                   </a>
                 </div>
               </div>

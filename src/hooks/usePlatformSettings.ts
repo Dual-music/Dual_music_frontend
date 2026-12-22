@@ -28,7 +28,7 @@ export interface ContactInfo {
   address: string;
 }
 export const DEFAULT_CONTACT: ContactInfo = {
-  email: "contact@dualmusic.com",
+  email: "contact@dualmusic.pro",
   phone: "+33 1 23 45 67 89",
   address: "123 Avenue de la Musique, 75001 Paris, France",
 };
